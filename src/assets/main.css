@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.js';
+
+@font-face {
+  font-family: 'Geometria';
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/Geometria-Medium.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Geometria';
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/Geometria-Bold.ttf') format('truetype');
+}
+
+body {
+  @apply m-0 box-border font-['Geometria'] leading-normal font-medium text-[#797687];
+}
+
+@layer components {
+  .title {
+    @apply font-bold text-24 text-[#002B77];
+  }
+}
